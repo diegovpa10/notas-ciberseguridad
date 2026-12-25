@@ -3,8 +3,8 @@ Apuntes propios para un analista SOC / Help Desk Junior
 Esttudiante de Ingenieria Informatica
 
 ## Índice
-- [Git](git/) - [Linux](linux/) - [Redes](redes/)
-- [Python](python/) - [Docker](docker/) - [TryHackMe (conceptos)](tryhackme/)
+- [Git](git/) · [Linux](linux/) · [Redes](redes/)
+- [Python](python/) · [Docker](docker/) · [TryHackMe (conceptos)](tryhackme/)
 - [Glosario](glosario.md)
 
 ### Cómo está organizado
