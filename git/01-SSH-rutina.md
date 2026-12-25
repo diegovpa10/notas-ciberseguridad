@@ -24,8 +24,9 @@ La llave son 2 archivos
 1. Crear la llave: `ssh-keygen -t ed25519 -C "mi-correo"` (Enter en la ruta, contraseña propia).
 2. Copiar la pública con `type ...id_ed25519.pub`.
 3. GitHub: Settings > SSH and GPG keys > New SSH key > pegar.
-4. Probar: `ssh -T git@github.com`.
-5. En el repositorio: `git remote set-url origin git@github.com:USUARIO/notas-ciberseguridad.git`.
+4. git clone git@github.com:diegovpa10/notas-ciberseguridad.git
+5. Probar: `ssh -T git@github.com`.
+6. En el repositorio: `git remote set-url origin git@github.com:USUARIO/notas-ciberseguridad.git`.
 
 ## Error común
 Puse una ruta propia al crear la llave, apuntando a una carpeta que ya existía, y falló.
@@ -38,7 +39,7 @@ cd notas-ciberseguridad
 git pull                  # traigo cambios
 # ... escribo mis notas ...
 git status                # qué cambió
-git diff                  # reviso el contenido
+git diff                  # reviso el contenido, usa q para salir y b para subir una pagina y flechas para bajar
 git add .                 # preparo todo
 git commit -m "git: notas de ramas"   # guardo con mensaje claro
 git push                  # subo a GitHub
