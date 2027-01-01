@@ -1,5 +1,5 @@
 # Git: conectar mi PC con GitHub por SSH
-fecha: 2026-12-24
+Fecha: 2026-12-24
 
 ## Qué es y para que sirve
 Cuando hago `git push`, GitHub necesita saber quien soy yo
